@@ -1,0 +1,54 @@
+.button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  padding: 6px 10px;
+  border-radius: 20px;
+
+  background: transparent;
+  border: none;
+  cursor: pointer;
+
+  transition: opacity 0.2s ease;
+}
+
+.button:hover {
+  opacity: 0.85;
+}
+
+.track {
+  position: relative;
+  width: 44px;
+  height: 24px;
+
+  background-color: #d1d5db;
+  border-radius: 999px;
+
+  transition: background-color 0.3s ease;
+}
+
+.thumb {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+
+  width: 20px;
+  height: 20px;
+
+  background-color: #ffffff;
+  border-radius: 50%;
+
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease;
+}
+
+.icon {
+  font-size: 18px;
+  user-select: none;
+}
+
+.darkThumb {
+  transform: translateX(20px);
+  background-color: #374151;
+}
